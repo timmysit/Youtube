@@ -1,0 +1,131 @@
+.header{
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    border-bottom: 1px solid rgb(201, 201, 201);
+    background-color: white;
+    z-index: 100;
+}
+.left-section{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.menu{
+    height: 24px;
+    margin-right: 24px;
+    margin-left: 24px;
+}
+.youtube-logo{
+    height: 20px;
+}
+.middle-section{
+    flex: 1;
+    margin: 0 35px 0 70px;
+    max-width: 500px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.search-input{
+    flex: 1;
+    height: 36.4px;
+    border:1px solid rgb(155, 155, 155);
+    border-radius: 2px;
+    font-size: 16px;
+    padding-left: 20px;
+    box-shadow: inset 1px 2px 3px rgb(179, 179, 179);
+    width: 0;
+}
+.search-input::placeholder{
+    font-size: 16px;
+}
+.search-button{
+    width: 66px;
+    height: 40px;
+    border:1px solid rgb(155, 155, 155);
+    margin: 0 20px 0 0;
+    background-color: rgb(235, 235, 235);
+    margin-left: -2px;
+    border-radius: 2px;
+    position: relative;
+    box-shadow: inset 1px 2px 3px rgb(179, 179, 179);
+}
+.tool-tip{
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding: 4px;
+    bottom: -30px;
+    font-size: 12px;
+    border-radius: 2px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+    pointer-events: none;
+}
+.search-button:hover .tool-tip,
+.voice-button:hover .tool-tip,
+.upload-box:hover .tool-tip,
+.apps-box:hover .tool-tip,
+.notification-box:hover .tool-tip{
+    opacity: 1;
+}
+.voice-button,
+.search-button,
+.upload-box,
+.apps-box,
+.notification-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.search-icon,
+.voice-icon {
+    height: 24px;
+}
+.voice-button{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(235, 235, 235);
+    position: relative;
+}
+.right-section{
+    margin-right: 20px;
+    width: 180px;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: space-between;
+    align-items: center;
+}
+.upload{
+    height: 24px;
+}
+.apps{
+    height: 24px;
+}
+.notification-count{
+    position: absolute;
+    top: -5px;
+    right: -4px;
+    background-color: red;
+    color: white;
+    font-size: 11px;
+    padding: 2px 5.5px 2px 5.5px;
+    border-radius: 8px;
+}
+.notifications{
+    height: 24px;
+}
+.user-picture{
+    height: 32px;
+    border-radius: 16px;
+}
